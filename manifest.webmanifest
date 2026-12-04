@@ -1,0 +1,15 @@
+{
+  "name": "Ritim — Görev & Alışkanlık",
+  "short_name": "Ritim",
+  "description": "Yapılacaklar panosu ve günlük alışkanlık takibi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f1ff",
+  "theme_color": "#7c5cff",
+  "lang": "tr",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
